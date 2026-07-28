@@ -8,6 +8,7 @@ int main() {
 
     printf("Enter the first character of your name: ");
 
+
     scanf("%c", &name_first);
 
     printf("Enter your age and height: ");
